@@ -13,7 +13,7 @@ on:
 jobs:
   engine-logic:
     name: Engine logic + contract
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2404
     steps:
       - uses: actions/checkout@v4
 
